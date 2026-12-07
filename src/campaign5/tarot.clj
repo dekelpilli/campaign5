@@ -65,9 +65,8 @@
   (add-random-discoverable :meta legendary data ctx card))
 
 (defmethod handle-card "The Hierophant" [legendary _ _ card]
-  ;TODO come up with something else
-  (update legendary :mods conj
-          {:template   "Shrines targeting this item accept any token type."
+  (update legendary :notes (fnil conj [])
+          {:template   "When turning in this item, generate three legendary items and choose one."
            :affinities #{:meta}
            :metadata   [(card-origin-meta card)]}))
 
@@ -94,6 +93,7 @@
 
 (defmethod handle-card "Judgement" [legendary _ _ card]
   (update legendary :notes (fnil conj [])
+          ;SPEC: All-in
           {:template   "Draw 3 tarot cards after creating this item. Then, either discard this item, or 3 tarot cards."
            :affinities #{:meta}
            :metadata   [(card-origin-meta card)]}))

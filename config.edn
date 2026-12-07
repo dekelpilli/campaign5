@@ -21,6 +21,7 @@
                :generator {:hidden? true
                            :history :never}
                :data      {:inline {:view-model {:loot/title    "Tarot cards"
+                                                 ;SPEC: Hedger
                                                  :loot/sections [{:section/items [{:item/body "Draw 1 tarot card"}]}]}}}}
               {:type      :jar
                :id        :tarot
@@ -66,7 +67,7 @@
                :label   "Group Social"
                :section "Utilities"}]
  :reporting  #include "reporting.edn"
- :loot-table [{:id     :rings
+ :loot-table [{:id     :rings ;SPEC: Intentional (reference new page tool with reliquary + ring)
                :ranges [[1 18] [100 100]]}
               {:id     :rune-loot
                :ranges [[19 36] [100 100]]}
@@ -76,5 +77,6 @@
                :ranges [[55 72] [100 100]]}
               {:id     :vestiges
                :ranges [[73 90] [100 100]]}
+              ;SPEC: Gambler
               {:id     :special-result
                :ranges [[91 99]]}]}

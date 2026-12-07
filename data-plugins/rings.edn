@@ -141,7 +141,7 @@
                        :template   "Choose a ring type (animal). All equipped rings of that type apply their effects to your minions instead of to you (although any conditions are still based on your rings)."
                        :affinities #{:meta}
                        :points     2}]}
- :let        {:ring {:choose :rings}}
+ :let        {:ring {:choose :rings}} ;SPEC: Forager
  :view-model {:loot/title    "{{ring.name}} {{ring.material}} Ring"
               :loot/vars     {:points {:value {:data/field [:ring :points]}
                                        :step  -1}}

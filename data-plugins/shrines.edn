@@ -15,6 +15,7 @@
                          :cost    5
                          :targets ["legendary"]}
                         {:name    "Discovered Potential"
+                         ;SPEC: Seeker
                          :effect  "Add a new random discovery modifier on a legendary item, or progress an already discovered modifier. If there is already one progressed modifier, you may continue its progress instead of taking the offered outcome."
                          :cost    75
                          :targets ["legendary"]}
@@ -27,8 +28,9 @@
                          :cost    10
                          :targets ["legendary"]}
                         {:name    "Forging"
+                         ;SPEC: Bare
                          :effect  "Reduce the point cost of a ring by 1, to no less than half of its original point cost."
-                         :cost    35
+                         :cost    35 ;SPEC: Jeweller
                          :targets ["ring"]}
                         {:name    "Honing"
                          :effect  "Upgrade a random upgradeable mod on a rune with 4 or more mods."
@@ -36,6 +38,7 @@
                          :targets ["rune"]}
                         {:name    "Inspiration"
                          :effect  "Choose a new inspiration for your runes. If you already have 3 inspirations, choose an old one to replace. All runes belonging to the removed inspiration will be automatically replaced with a random one-mod rune from the new inspiration, and the difference in value will be refunded."
+                         ;SPEC: Vacillator
                          :cost    10
                          :targets ["rune"]}
                         {:name    "Merging"
@@ -44,7 +47,7 @@
                          :targets ["rune"]}
                         {:name    "Reimagining"
                          :effect  "Mark a runic mod for removal, and ensure it can never be found again. It will be replaced (on all runes) with a new mod for the same source of inspiration once it is available."
-                         :cost    10
+                         :cost    10 ;SPEC: Vacillator
                          :targets ["rune"]}
                         {:name    "Weaving"
                          :effect  "Add a random mod to a rune with fewer than 4 mods. The rune will be from the same inspiration, and will not be the same as any of the existing mods."

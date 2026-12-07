@@ -11,7 +11,7 @@
                               "lima" "mike" "november" "oscar" "papa" "quebec" "romeo" "sierra" "tango" "uniform"
                               "victor" "whiskey" "x-ray" "yankee" "zulu"])
 
-(def ^:private max-mods 4)
+(def ^:private max-mods 4) ;SPEC: Substantive
 
 (defn- mod-id [mod] (get-in mod [:vars :id :value]))
 

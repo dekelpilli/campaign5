@@ -12,7 +12,7 @@
   (cond-> []
           (seq reliquary) (conj {:label  "Shrine of Refinement"
                                  :action ::refinement})
-          (or (< (count reliquary) 3)
+          (or (< (count reliquary) 3) ;SPEC: Overcharged
               (some #(rank/available (:vars %) nil) reliquary))
           (conj {:label  "Shrine of Annexation"
                  :action ::annexation})))

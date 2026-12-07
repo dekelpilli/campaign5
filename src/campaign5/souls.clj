@@ -36,6 +36,7 @@
                                             :item/body  "{{ origin }}"}
                                            {:item/title "Era"
                                             :item/body  "{{ era }}"}]})
+   ;SPEC: Dissociative
    :loot/actions  (into [{:action/label "Refresh"
                           :action/event [:loot/action {:id     id
                                                        :action ::refresh}]}
