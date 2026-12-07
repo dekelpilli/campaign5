@@ -55,7 +55,7 @@
                       (throw (ex-info "Unknown soul" {:trait trait})))
         adopt     (fn [soul [idx [section _]]]
                     (let [item         (get-in view-model [:loot/sections idx :section/items 0])
-                          section-data (into (get base section) (u/item->mod item))]
+                          section-data (into (get base section) (dissoc (u/item->mod item) :metadata))]
                       (assoc soul section section-data)))]
     (-> (reduce adopt base (map-indexed vector mod-sections))
         (assoc :trait trait

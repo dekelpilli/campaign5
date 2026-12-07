@@ -47,6 +47,7 @@
   :priority 2
   :template "The resulting legendary item's discoverable mods are replaced by signature mods of other legendary items."}
  {:name     "The Hierophant"
+  ;TODO come up with something else
   :template "Shrines targeting the resulting legendary item accept any token type."}
  {:name     "%s of Cups"
   :template "Generate the turn in of these cards {{n}} times. Based on name alone (and there may be duplicates for the same name), the player may choose which result to take."}

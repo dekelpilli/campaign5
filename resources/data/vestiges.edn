@@ -90,10 +90,10 @@
                :affinities #{:tactics :control}}
               {:template   "You have +1 AB with weapon attacks while you are concentrating on a spell or are under the effect of a spell you have cast, and +1 AB with spells against enemies you have hit with a weapon attack."
                :affinities #{:offence}}
-              {:template   "Loot modifiers that specifically benefit your attacks or maneuvers also benefit your spells."
+              {:template   "Loot modifiers that specifically benefit your weapon attacks or maneuvers also benefit your spells."
                :affinities #{:meta}}
-              {:template   "+1 damage with attacks for each of your loot modifiers that specifically benefit spells." ;TODO revisit after other loot slots are fully defined, might be too strong?
-               :affinities #{:meta}}]}
+              {:template   "+1 damage with weapon attacks for each of your loot modifiers that specifically benefit spells." ;TODO revisit after other loot slots are fully defined, might be too strong?
+               :affinities #{:meta :offence}}]}
  {:depiction "an obelisk"
   :info      "Specialises in teleportation and conjuration, without a focus on spellcasting, granting greater control of the battlefield."
   :mods      [{:template   "When you make an opportunity attack, you may make a Will spell attack against that target instead. If the attack succeeds, teleport the target to a random safe and unoccupied space you can see within 20 feet of them (2d9, where 5/5 is no effect)."

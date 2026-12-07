@@ -65,6 +65,7 @@
   (add-random-discoverable :meta legendary data ctx card))
 
 (defmethod handle-card "The Hierophant" [legendary _ _ card]
+  ;TODO come up with something else
   (update legendary :mods conj
           {:template   "Shrines targeting this item accept any token type."
            :affinities #{:meta}
