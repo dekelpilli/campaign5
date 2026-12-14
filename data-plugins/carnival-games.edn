@@ -1,0 +1,47 @@
+{:tables     {:games [{:name  "Codenames"
+                       :rules [{:line "The party chooses one person to be the spymaster (person who gives the clues). If no one wants to do it, decide via d20s."}
+                               {:line "On a standard pass-and-play Codenames game, the person will give a hint. The rest of the party then decides what to answer."}
+                               {:line "For each correct answer, the game rewards +1 reward."}
+                               {:line "For each enemy word, the game rewards -1 reward."}
+                               {:line "If an assassin is contacted, no reward is granted."}
+                               {:line "Rewards are allocated randomly (d20 roll off)."}]}
+                      {:name  "Foodoguessr"
+                       :rules [{:line "Host chooses a [random food](https://randommer.io/random-food-generator), "}
+                               {:line "The players each roll a d20 to determine turn order (descending), and the chef gives an initial clue of 'food type' (eg. meat, vegetable, fruit, grain, etc.)."}
+                               {:line "Players each write down a secret guess and reveal together. Any correct are rewarded."}
+                               {:line "If none get it right, in turn order each round, a player can ask a yes or no question, then all guess together again."}]}
+                      {:name  "Geoguessr, vs host"
+                       :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party/lobby) (Map: world, Game Mode: live challenge, Movement: No Move,  1 round) and invites party."}
+                               {:line "Players may discuss and collaborate before giving their answers."}
+                               {:line "If any player is closer than the host, +1 reward."}
+                               {:line "If any player is in the right country, +1 reward."}
+                               {:line "If any player got >4000 points, +1 reward."}
+                               {:line "Rewards are allocated randomly (d20 roll off)."}]}
+                      {:name  "Geoguessr, vs each other"
+                       :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party/lobby) (Map: world, Game Mode: live challenge, Movement: No Move, 1 round) and invites party."}
+                               {:line "Players may not discuss or share answers/opinions."}
+                               {:line "Each player that is in the right country or got >4000 points gets +1 reward."}
+                               {:line "The player with the most points gets +1 reward."}]}
+                      {:name  "Two Truths and a Lie"
+                       :rules [{:line "The players must play 2 truths and a lie with each other, about either their backstories, loot, or class features."}
+                               {:line "Continues until a round ends with a winner. Someone wins when they trick all others, but also correctly guesses at least one other player that same round."}
+                               {:line "Each winner is granted one reward."}]}
+                      {:name  "Wordle"
+                       :rules [{:line "A [random 5-letter word is chosen](https://randomwordgenerator.com/)."}
+                               {:line "Players will play competitive Wordle, sending their guesses secretly to DM and getting their colour answers out loud (to up the tension)."}
+                               {:line "Each winner is granted one reward."}]}]
+              :rewards  [{:reward "one loot roll"}
+                         {:reward "A random class feature from a random class"}
+                         {:reward "Gain proficiency in a random skill, rerolling if already proficient"}
+                         {:reward "Gain a mission-completion ticket, which may be turned in at any time to complete a mission you have"}
+                         {:reward "Gain one use of a random shrine"}
+                         {:reward "Gain one advantaged loot roll from another DM's loot table"}]}
+ :let        {:game   {:choose :games}
+              :reward {:choose :rewards}}
+ :view-model {:loot/title    "{{game.name}}"
+              :loot/subtitle "Carnival Game"
+              :loot/sections [{:section/heading "Rules"
+                               :section/items   {:data/each [:game :rules]
+                                                 :data/as   {:item/body {:data/field :line}}}}
+                              {:section/heading "Reward"
+                               :section/items   [{:item/body {:data/field [:reward :reward]}}]}]}}

@@ -56,6 +56,11 @@
                :id    :shrines
                :label "Shrines"
                :data  {:source "data-plugins/shrines.edn"}}
+              {:type    :data
+               :id      :carnival-games
+               :label   "Carnival games"
+               :section "Utilities"
+               :data    {:source "data-plugins/carnival-games.edn"}}
               {:type    :jar
                :id      :soul-procs
                :label   "Soul Procs"

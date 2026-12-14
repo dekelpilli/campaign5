@@ -21,3 +21,4 @@ history.edn
 # mdbook output
 
 docs/book
+.openidea/

@@ -209,6 +209,7 @@
 
 (defmethod handle-card "The Fool" [legendary _ _ card]
   (update legendary :mods conj
+          ;SPEC: All-in
           {:template "The sell price of legendary item should be calculated as if only 2 cards were used for its turn in."
            :metadata [(card-origin-meta card)]}))
 
