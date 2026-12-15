@@ -48,15 +48,18 @@
                         {:name  "Hearoguessr" ; animal sounds?
                          :rules []}
                         {:name  "Langoguessr"
-                         :rules ["Host plays a sentence from a [random language](https://languageguessr.io/)."
-                                 "Each player sends their guess in secret."
-                                 "Each player whose guess scored was at least 80% close, gets +1 reward."
-                                 "Each player that guessed the correct language gets +1 reward."
-                                 "If no rewards have been given out, the player that guessed closest gets 1 reward."]}
+                         :rules [{:line "Host plays a sentence from a [random language](https://languageguessr.io/)."}
+                                 {:line "Each player sends their guess in secret."}
+                                 {:line "Each player whose guess scored was at least 80% close, gets +1 reward."}
+                                 {:line "Each player that guessed the correct language gets +1 reward."}
+                                 {:line "If no rewards have been given out, the player that guessed closest gets 1 reward."}]}
                         {:name  "Bananagrams-style most words in a minute? Or Boggle instead"
                          :rules []}
-                        {:name  "" ;Ito, for each consequtive word you get a reward
-                         :rules []}
+                        {:name  "Ito"
+                         :rules [{:line "Host sets up a game of Ito, where each player gets one number card."}
+                                 {:line "Host draws a topic card, and the party may choose which side of the card to use."}
+                                 {:line "Play the game as normal, and grant a number of rewards equal to the successful streak created (min 1)."}
+                                 {:line "Rewards are allocated randomly (d20 roll off)."}]}
                         {:name  ""
                          :rules []};steal liars dice idea?
                         {:name  "Just One"
@@ -71,11 +74,12 @@
                                  {:line "Players take turns completing the task, timed by the host."}
                                  {:line "The closest guess wins a reward, and the fastest time wins a reward."}]}
                         {:name  "Reverse Akinator"
-                         :rules ["Host loads up a [Reverse Akinator](https://askjev.app/) game."
-                                 "Players take it in turns (d20 order) to ask questions, but they may discuss before asking."
-                                 "If players get it in <5 questions, 4 rewards. <10: 3. <15: 2. <=20: 1."
-                                 "If they fail to get it, no rewards."
-                                 "Host can use judgement - if Jev was unhelpful/incorrect, extensions may be granted, or even a second attempt."]}
+                         :rules [{:line "Host loads up a [Reverse Akinator](https://askjev.app/) game."}
+                                 {:line "Players take it in turns (d20 order) to ask questions, but they may discuss before asking."}
+                                 {:line "If players get it in <5 questions, 4 rewards. <10: 3. <15: 2. <=20: 1."}
+                                 {:line "If they fail to get it, no rewards."}
+                                 {:line "Host can use judgement - if Jev was unhelpful/incorrect, extensions may be granted, or even a second attempt."}
+                                 {:line "Rewards are allocated randomly (d20 roll off)."}]}
                         {:name  ""
                          :rules []} ;circle drawing game?
                         ]
