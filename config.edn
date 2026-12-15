@@ -70,7 +70,13 @@
               {:type    :builtin
                :id      :social
                :label   "Group Social"
-               :section "Utilities"}]
+               :section "Utilities"}
+              {:type    :jar
+               :id      :languages
+               :label   "Language distances"
+               :section "Carnival tools"
+               :jar     {:path       "target/campaign5.jar"
+                         :entrypoint campaign5.languages/-language-distance-generator}}]
  :reporting  #include "reporting.edn"
  :loot-table [{:id     :rings ;SPEC: Intentional (reference new page tool with reliquary + ring)
                :ranges [[1 18] [100 100]]}

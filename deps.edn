@@ -2,7 +2,8 @@
  :deps    {org.clojure/clojure           {:mvn/version "1.12.6"}
            tools.spies/sns-companion-sdk {:local/root "libs/sns-companion-sdk"}}
  :aliases {:dev      {:extra-paths ["dev"]
-                      :extra-deps  {org.clojure/tools.namespace {:mvn/version "1.5.1"}}}
+                      :extra-deps  {org.clojure/tools.namespace {:mvn/version "1.5.1"}
+                                    org.clojure/data.csv        {:mvn/version "1.1.0"}}}
            :build    {:extra-paths ["."]
                       :extra-deps  {io.github.clojure/tools.build {:mvn/version "0.10.14"}}
                       :ns-default  build}

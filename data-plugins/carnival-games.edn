@@ -47,8 +47,12 @@
                                  {:line "If no one gets it right, second round of guessing until someone does."}]}
                         {:name  "Hearoguessr" ; animal sounds?
                          :rules []}
-                        {:name  "Langoguessr" ; hear words from a random language, see who identifies it (https://languageguessr.io/)
-                         :rules []}
+                        {:name  "Langoguessr"
+                         :rules ["Host plays a sentence from a [random language](https://languageguessr.io/)."
+                                 "Each player sends their guess in secret."
+                                 "Each player whose guess scored was at least 80% close, gets +1 reward."
+                                 "Each player that guessed the correct language gets +1 reward."
+                                 "If no rewards have been given out, the player that guessed closest gets 1 reward."]}
                         {:name  "Bananagrams-style most words in a minute? Or Boggle instead"
                          :rules []}
                         {:name  "" ;Ito, for each consequtive word you get a reward
@@ -66,10 +70,14 @@
                                  {:line "Players guess what the average amount of time taken will be for spelling that word using chopsticks to pick up letters."}
                                  {:line "Players take turns completing the task, timed by the host."}
                                  {:line "The closest guess wins a reward, and the fastest time wins a reward."}]}
+                        {:name  "Reverse Akinator"
+                         :rules ["Host loads up a [Reverse Akinator](https://askjev.app/) game."
+                                 "Players take it in turns (d20 order) to ask questions, but they may discuss before asking."
+                                 "If players get it in <5 questions, 4 rewards. <10: 3. <15: 2. <=20: 1."
+                                 "If they fail to get it, no rewards."
+                                 "Host can use judgement - if Jev was unhelpful/incorrect, extensions may be granted, or even a second attempt."]}
                         {:name  ""
-                         :rules []} ;who am i/20 qs style game, starts with 4 rewards and -1 reward for every 5 questions needed. random guesser or d20
-                        {:name  ""
-                         :rules []}                        ;circle drawing game?
+                         :rules []} ;circle drawing game?
                         ]
               :rewards [{:reward "one loot roll"}
                         {:reward "A random class feature from a random class"}
