@@ -45,32 +45,37 @@
                          :rules [{:line "Host gets a random spice from the pantry, giving a little to each player."}
                                  {:line "Each player that gets it right get one reward."}
                                  {:line "If no one gets it right, second round of guessing until someone does."}]}
-                        {:name  "Hearoguessr" ; animal sounds?
-                         :rules []}
                         {:name  "Langoguessr"
                          :rules [{:line "Host plays a sentence from a [random language](https://languageguessr.io/)."}
                                  {:line "Each player sends their guess in secret."}
                                  {:line "Each player whose guess scored was at least 80% close, gets +1 reward."}
                                  {:line "Each player that guessed the correct language gets +1 reward."}
                                  {:line "If no rewards have been given out, the player that guessed closest gets 1 reward."}]}
-                        {:name  "Bananagrams-style most words in a minute? Or Boggle instead"
-                         :rules []}
                         {:name  "Ito"
                          :rules [{:line "Host sets up a game of Ito, where each player gets one number card."}
                                  {:line "Host draws a topic card, and the party may choose which side of the card to use."}
                                  {:line "Play the game as normal, and grant a number of rewards equal to the successful streak created (min 1)."}
                                  {:line "Rewards are allocated randomly (d20 roll off)."}]}
-                        {:name  ""
-                         :rules []};steal liars dice idea?
+                        {:name  "Liar's Dice"
+                         :rules ["The players must play liar's dice with each other."
+                                 "Each Player rolls a d20 to determine turn order (descending), then secretly rolls 5d6."
+                                 "Each player's turn has two options: call the previous bid a lie (ending the game), or raising the bid."
+                                 "Bids bet on the MINIMUM of how many of a certain die face is present on the WHOLE table."
+                                 "Raising a bid means either increasing die quantity or face value, or reducing face value with a quantity increase (never reducing quantity)."
+                                 "When you have a lie called out, or when you call out a lie incorrectly, you are out."
+                                 "Causing someone to go out (when they call out your truth or when you call out their lie) grants +1 reward."
+                                 "Restart (and re-roll) until there's only one player left."]}
                         {:name  "Just One"
-                         :rules [{:line "Host generates a random category."} ;TODO find link - https://www.piliapp.com/random/wheel/categories/? https://randomtopics.app/random-category-generator?
+                         :rules [{:line "Host generates a [random category and letter](https://randomtopics.app/random-category-generator)."}
                                  {:line "Each player gives a word from that category (via Discord), trying to not give the same word as anyone else."}
                                  {:line "Go around the table saying the given word, then move on to the next round."}
-                                 {:line "For every X words given before someone was knocked out, the party gets +1 reward."}
+                                 {:line "For every 3 words given before someone was knocked out, the party gets +1 reward."}
                                  {:line "Rewards are allocated randomly (d20 roll off)."}]}
-                        {:name  "Speedy Chopsticks"
-                         :rules [{:line "Host generates a random word with no repeat letters."}
+                        {:name  "Chopsticking Bee"
+                         :rules [{:line "Host generates a [random 1d4+6-letter heterogram](https://www.dcode.fr/heterogram)."}
                                  {:line "Players guess what the average amount of time taken will be for spelling that word using chopsticks to pick up letters."}
+                                 {:line "Chopsticks can only be used with one hand, and players cannot touch the letter blocks with their hands. Other than that, no restrictions on chopstick technique."}
+                                 {:line "Task begins with all letters inside an open Bananagrams bag."}
                                  {:line "Players take turns completing the task, timed by the host."}
                                  {:line "The closest guess wins a reward, and the fastest time wins a reward."}]}
                         {:name  "Reverse Akinator"
@@ -85,10 +90,12 @@
                         ]
               :rewards [{:reward "one loot roll"}
                         {:reward "A random class feature from a random class"}
-                        {:reward "Gain proficiency in a random skill, rerolling if already proficient"}
+                        {:reward "Gain proficiency in a random skill in which you are not already proficient. If no such skill exists, gain an expertise die in a random skill"}
                         {:reward "Gain a mission-completion ticket, which may be turned in at any time to complete a mission you have"}
                         {:reward "Gain one use of a random shrine"}
-                        {:reward "Gain one advantaged loot roll from another DM's loot table"}]}
+                        {:reward "Gain one advantaged loot roll from another DM's loot table"}
+                        {:reward "Gain 25 shrine tokens"}
+                        {:reward "Gain a travel charm. After rolling for a journey activity, you may consume any number of travel charms to lower your journey activity's critical requirement by 1 point per charm used"}]}
  :let        {:game   {:choose :games}
               :reward {:choose :rewards}}
  :view-model {:loot/title    "{{game.name}}"

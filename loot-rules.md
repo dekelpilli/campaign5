@@ -70,5 +70,9 @@ Loot can be obtained or improved in the following ways:
 - When a player picks a specialisation, they immediately gain the related loot result (or a loot roll for misc specialisations)
 
 ## Carnival games? Activities:
-- Codenames pass-and-play, one loot per word guessed (one turn)
-- Think about this more when doing journey activities
+- Journey activities:
+  - grant carnival reward on crit
+  - Only half of the party rolls? always 2?
+    - Shared outcome (DCs are doubled/multiplied by number of rollers)
+    - Reduces crits (caps at 1)
+    - Allows players with shit skills to not be poor, while still allowing high skill investment to help the party
