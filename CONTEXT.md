@@ -2,6 +2,8 @@
 
 The loot economy for a Spies and Spiders campaign (a TTRPG derived from D&D; rule differences: https://homebrewery.naturalcrit.com/share/Zbg0uhdcWAVM, full content: https://spies.tools): what players find, how it is upgraded, and the currency that drives upgrades.
 
+This is a plugin for S&S Companion (see [../sns-companion](../sns-companion))).
+
 ## Language
 
 ### Mods

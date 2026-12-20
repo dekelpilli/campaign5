@@ -32,5 +32,5 @@
                          {:id         "delta"
                           :vars       {:damage {:value 4
                                                 :step  2}}
-                          :template   "Your ranged spell attacks have +{{damage}} when against targets further away than the spell's natural range, and +{{damage}} damage with ranged weapon attacks made at long range."
+                          :template   "Your ranged spell attacks have +{{damage}} damage when against targets further away than the spell's natural range, and +{{damage}} damage with ranged weapon attacks made at long range."
                           :affinities #{:offence}}]}]}

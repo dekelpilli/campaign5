@@ -14,7 +14,7 @@
  {:name     "The Chariot"
   :template "The resulting legendary item will start with a 'tactics' affinity modifier from another legendary item's discoverable mods."}
  {:name     "Strength"
-  :template "The resulting legendary item will start with a 'offence' affinity modifier from another legendary item's discoverable mods."}
+  :template "The resulting legendary item will start with an 'offence' affinity modifier from another legendary item's discoverable mods."}
  {:name     "Wheel of Fortune"
   :template "The resulting legendary item will start with a 'meta' affinity modifier from another legendary item's discoverable mods."}
  {:name     "Temperance"
@@ -32,13 +32,13 @@
  {:name     "Death"
   :priority 5
   :template "The downside modifiers on the resulting legendary item are replaced by the downside modifiers on a random other legendary item."}
- {:name     "The Hanging Man"
+ {:name     "The Hanged Man"
   :template "The resulting legendary item cannot be targeted by Revealed Potential shrines, but Discovered Potential shrines targeting it are 15 tokens cheaper."}
  {:name     "The Sun"
   :template "The resulting legendary item starts at level 2."}
  {:name     "The Moon"
   :priority 4
-  :template "The resulting legendary cannot be targeted by Shrines, but it starts with a random amount of its discoverable mods (min 1)."}
+  :template "The resulting legendary item cannot be targeted by Shrines, but it starts with a random amount of its discoverable mods (min 1)."}
  {:name     "The Star"
   :template "The resulting legendary item starts with a signature modifier from a random other legendary item."}
  {:name     "The World"
@@ -49,7 +49,7 @@
   :priority 2
   :template "The resulting legendary item's discoverable mods are replaced by signature mods of other legendary items."}
  {:name     "The Hierophant"
-  :template "This turn in allows you to choose one outcome out of three resulting legendary items, instead of just one.."}
+  :template "This turn in allows you to choose one outcome out of three resulting legendary items, instead of just one."}
  {:name     "%s of Cups"
   :template "Generate the turn in of these cards {{n}} times. Based on name alone (and there may be duplicates for the same name), the player may choose which result to take."}
  {:name     "Page of Cups"
@@ -72,7 +72,7 @@
   :template "Discovered Potential and Revealed Potential Shrines costs are reduced by 10 tokens on the resulting legendary item, and this value can be ranked up."}
  {:name     "%s of Swords"
   :priority 3
-  :template "Each discoverable mod has a {{times 7 n}}% to be randomly upgraded once. Once a mod is discovered, you might learn that it starts already upranked."}
+  :template "Each discoverable mod has a {{times 7 n}}% chance to be randomly upgraded once. Once a mod is discovered, you might learn that it starts already upranked."}
  {:name     "Page of Swords"
   :template "Draw a card from the Swords Courts deck."}
  {:name     "Knight of Swords"

@@ -43,8 +43,8 @@
             :template   "Up to {{limit}} creatures of your choice that you can see are healed by this soul. The soul inherits your outgoing healing modifiers for this action."
             :affinities #{:support}}}
  {:trait   "Mastery"
-  :passive {:vars       {:damage 2
-                         :step   1}
+  :passive {:vars       {:damage {:value 2
+                                  :step  1}}
             :template   "+{{damage}} damage with martial weapons."
             :affinities #{:offence}}
   :proc    {:vars       {:multiplier 1}

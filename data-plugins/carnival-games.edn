@@ -7,11 +7,11 @@
                                  {:line "Rewards are allocated randomly (d20 roll off)."}]}
                         {:name  "Foodoguessr"
                          :rules [{:line "Host chooses a [random food](https://randommer.io/random-food-generator)."}
-                                 {:line "The players each roll a d20 to determine turn order (descending), and the chef gives an initial clue of 'food type' (eg. meat, vegetable, fruit, grain, etc.)."}
+                                 {:line "The players each roll a d20 to determine turn order (descending), and the host gives an initial clue of 'food type' (eg. meat, vegetable, fruit, grain, etc.)."}
                                  {:line "Players each write down a secret guess and reveal together. Any correct are rewarded."}
                                  {:line "If none get it right, in turn order each round, a player can ask a yes or no question, then all guess together again."}]}
                         {:name  "Geoguessr, vs host"
-                         :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party/lobby) (Map: world, Game Mode: live challenge, Movement: No Move,  1 round) and invites party."}
+                         :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party/lobby) (Map: world, Game Mode: live challenge, Movement: No Move, 1 round) and invites party."}
                                  {:line "Players may discuss and collaborate before giving their answers."}
                                  {:line "If any player is closer than the host, +1 reward."}
                                  {:line "If any player is in the right country, +1 reward."}
@@ -40,15 +40,15 @@
                         {:name  "Taboo"
                          :rules [{:line "Each player takes turns to give Taboo clues to the host."}
                                  {:line "Each player that has 4+ successful words in the time limit gets +1 reward."}
-                                 {:line "The player with the most successful words get +1 reward."}]}
+                                 {:line "The player with the most successful words gets +1 reward."}]}
                         {:name  "Sniffoguessr"
                          :rules [{:line "Host gets a random spice from the pantry, giving a little to each player."}
-                                 {:line "Each player that gets it right get one reward."}
+                                 {:line "Each player that gets it right gets one reward."}
                                  {:line "If no one gets it right, second round of guessing until someone does."}]}
                         {:name  "Langoguessr"
                          :rules [{:line "Host plays a sentence from a [random language](https://languageguessr.io/)."}
                                  {:line "Each player sends their guess in secret."}
-                                 {:line "Each player whose guess scored was at least 80% close, gets +1 reward."}
+                                 {:line "Each player whose guess scored at least 80% gets +1 reward."}
                                  {:line "Each player that guessed the correct language gets +1 reward."}
                                  {:line "If no rewards have been given out, the player that guessed closest gets 1 reward."}]}
                         {:name  "Ito"
@@ -57,14 +57,14 @@
                                  {:line "Play the game as normal, and grant a number of rewards equal to the successful streak created (min 1)."}
                                  {:line "Rewards are allocated randomly (d20 roll off)."}]}
                         {:name  "Liar's Dice"
-                         :rules ["The players must play liar's dice with each other."
-                                 "Each Player rolls a d20 to determine turn order (descending), then secretly rolls 5d6."
-                                 "Each player's turn has two options: call the previous bid a lie (ending the game), or raising the bid."
-                                 "Bids bet on the MINIMUM of how many of a certain die face is present on the WHOLE table."
-                                 "Raising a bid means either increasing die quantity or face value, or reducing face value with a quantity increase (never reducing quantity)."
-                                 "When you have a lie called out, or when you call out a lie incorrectly, you are out."
-                                 "Causing someone to go out (when they call out your truth or when you call out their lie) grants +1 reward."
-                                 "Restart (and re-roll) until there's only one player left."]}
+                         :rules [{:line "The players must play liar's dice with each other."}
+                                 {:line "Each player rolls a d20 to determine turn order (descending), then secretly rolls 5d6."}
+                                 {:line "Each player's turn has two options: call the previous bid a lie (ending the game), or raising the bid."}
+                                 {:line "Bids bet on the MINIMUM of how many of a certain die face is present on the WHOLE table."}
+                                 {:line "Raising a bid means either increasing die quantity or face value, or reducing face value with a quantity increase (never reducing quantity)."}
+                                 {:line "When you have a lie called out, or when you call out a lie incorrectly, you are out."}
+                                 {:line "Causing someone to go out (when they call out your truth or when you call out their lie) grants +1 reward."}
+                                 {:line "Restart (and re-roll) until there's only one player left."}]}
                         {:name  "Just One"
                          :rules [{:line "Host generates a [random category and letter](https://randomtopics.app/random-category-generator)."}
                                  {:line "Each player gives a word from that category (via Discord), trying to not give the same word as anyone else."}
@@ -84,10 +84,7 @@
                                  {:line "If players get it in <5 questions, 4 rewards. <10: 3. <15: 2. <=20: 1."}
                                  {:line "If they fail to get it, no rewards."}
                                  {:line "Host can use judgement - if Jev was unhelpful/incorrect, extensions may be granted, or even a second attempt."}
-                                 {:line "Rewards are allocated randomly (d20 roll off)."}]}
-                        {:name  ""
-                         :rules []} ;circle drawing game?
-                        ]
+                                 {:line "Rewards are allocated randomly (d20 roll off)."}]}]
               :rewards [{:reward "one loot roll"}
                         {:reward "A random class feature from a random class"}
                         {:reward "Gain proficiency in a random skill in which you are not already proficient. If no such skill exists, gain an expertise die in a random skill"}

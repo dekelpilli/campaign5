@@ -55,7 +55,7 @@
                        :points     5}
                       {:name       "Squid's"
                        :material   "Gold"
-                       :template   "+5ft reach for reviving downed allies while you have at least two Orangutan's rings equipped."
+                       :template   "+5ft reach for reviving downed allies while you have at least two Squid's rings equipped."
                        :affinities #{:support :tactics}
                        :points     7}
                       ;Silver rings: conditions based on other rings
@@ -87,7 +87,7 @@
                       {:name       "Porcupine's"
                        :material   "Silver"
                        :affinities #{:offence}
-                       :template   "This ring deals piecing harm, equal to 1d4 for each equipped Gold ring, to creatures that hit you with an attack."
+                       :template   "This ring deals piercing harm, equal to 1d4 for each equipped Gold ring, to creatures that hit you with an attack."
                        :points     6}
                       {:name       "Silverback's"
                        :material   "Silver"

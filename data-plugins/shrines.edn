@@ -16,7 +16,7 @@
                          :targets ["legendary"]}
                         {:name    "Discovered Potential"
                          ;SPEC: Seeker
-                         :effect  "Add a new random discovery modifier on a legendary item, or progress an already discovered modifier. If there is already one progressed modifier, you may continue its progress instead of taking the offered outcome."
+                         :effect  "Add a new random discoverable modifier on a legendary item, or progress an already discovered modifier. If there is already one progressed modifier, you may continue its progress instead of taking the offered outcome."
                          :cost    75
                          :targets ["legendary"]}
                         {:name    "Revealed Potential"

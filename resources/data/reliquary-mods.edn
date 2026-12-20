@@ -52,7 +52,7 @@
                :ability {:random :ability-scores}}
   :template   "While at least one contained soul is of humanoid origin, +{{skills}} with {{ability}} skills."
   :affinities #{:utility}}
- {:template   "Whenever a contained soul of fey origin procs, gain one free-action use of the Dash action that expires at the end of the combat"
+ {:template   "Whenever a contained soul of fey origin procs, gain one free-action use of the Dash action that expires at the end of the combat."
   :affinities #{:tactics}}
  {:vars       {:ab {:value  1
                     :points 4}}
@@ -75,15 +75,15 @@
  {:vars       {:rounds 1}
   :template   "While not under any duration-based soul effects, effects granted by contained souls' procs last for {{rounds}} additional round(s)."
   :affinities #{:meta}}
- {:template   "If all contained souls embody the same trait, their passive and proc mods are all considered to be one rank higher"
+ {:template   "If all contained souls embody the same trait, their passive and proc mods are all considered to be one rank higher."
   :affinities #{:meta}}
  {:template   "The proc chance of the first soul in this reliquary is doubled, but the other contained souls have a proc chance of 0%."
   :affinities #{:meta}}
- {:template   "The proc chance of the last soul in this reliquary is doubled, but it grants no passive bonus"
+ {:template   "The proc chance of the last soul in this reliquary is doubled, but it grants no passive bonus."
   :affinities #{:meta}}
- {:template   "The passive mods of contained souls are considered to be one rank higher, but you gain no bonuses from souls on rounds where at least one soul has procced"
+ {:template   "The passive mods of contained souls are considered to be one rank higher, but you gain no bonuses from souls on rounds where at least one soul has procced."
   :affinities #{:meta}}
- {:template   "When rolling for initiative for the first time on a given day, generate a random soul to be added to this reliquary until your next long rest"
+ {:template   "When rolling for initiative for the first time on a given day, generate a random soul to be added to this reliquary until your next long rest."
   :affinities #{:meta}}
  {:template   "The last soul in this reliquary always procs during the first round of combat, but otherwise has a proc chance of 0%."
   :affinities #{:meta}}
