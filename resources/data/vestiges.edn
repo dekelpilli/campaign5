@@ -62,7 +62,7 @@
   :info      "Grants bonuses that make you a more competent close combatant"
   :mods      [{:template   "You gain +1 global damage for each enemy that is Close to you (within 5 feet of you, or within reach of your melee attacks)."
                :affinities #{:offence}}
-              {:template   "No more than once per combat, when a creature enters a space that is within your reach, you may immediately move 5 feet towards it."
+              {:template   "No more than once per combat, when a creature enters a space that is within 5ft of your reach, you may immediately move 5 feet towards it."
                :affinities #{:tactics}}
               {:template   "Creatures that are Close to you are rattled. Additionally, you cannot be rattled."
                :affinities #{:control :survivability}}
