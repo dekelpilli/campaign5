@@ -56,25 +56,37 @@
                :id    :shrines
                :label "Shrines"
                :data  {:source "data-plugins/shrines.edn"}}
-              {:type    :data
-               :id      :carnival-games
-               :label   "Carnival games"
-               :section "Utilities"
-               :data    {:source "data-plugins/carnival-games.edn"}}
+              {:type    :builtin
+               :id      :social
+               :label   "Group Social"
+               :section "Utilities"}
+              {:type      :data
+               :id        :carnival-games
+               :label     "Carnival games"
+               :section   "Travel"
+               :generator {:hidden? true}
+               :data      {:source "data-plugins/carnival-games.edn"}}
+              {:type      :data
+               :id        :weather
+               :label     "Weather"
+               :section   "Travel"
+               :generator {:hidden? true}
+               :data      {:source "data-plugins/weather.edn"}}
+              {:type    :page
+               :id      :travel
+               :label   "Travel"
+               :section "Travel"
+               :page    {:tools [:weather :carnival-games]}}
               {:type    :jar
                :id      :soul-procs
                :label   "Soul Procs"
                :section "Utilities"
                :jar     {:path       "target/campaign5.jar"
                          :entrypoint campaign5.soul-procs/-soul-proc-generator}}
-              {:type    :builtin
-               :id      :social
-               :label   "Group Social"
-               :section "Utilities"}
               {:type    :jar
                :id      :languages
                :label   "Language distances"
-               :section "Carnival tools"
+               :section "Travel"
                :jar     {:path       "target/campaign5.jar"
                          :entrypoint campaign5.languages/-language-distance-generator}}]
  :reporting  #include "reporting.edn"

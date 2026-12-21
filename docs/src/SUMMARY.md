@@ -11,6 +11,9 @@
 - [Vestiges](loot/vestiges.md)
 - [Missions](loot/missions.md)
 
+# Misc
+- [Journey Activities](misc/journey-activities.md)
+
 # Reference
 
 - [Shrines](reference/shrines.md)

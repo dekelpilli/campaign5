@@ -10,7 +10,6 @@ Loot can be obtained or improved in the following ways:
 # Loot types
 
 ## Souls & Reliquaries
-[//]: # (- TODO When are reliquaries gained? Could be never and all changes happen via shrines. Alternatively, split soul/reliquary loot slot in 2, potentially granting both on one of the split, or just one)
 [//]: # (- identity: soul passives are quite numeric/basic)
 - Players have one reliquary, which can socket a maximum of 3 bound souls by default
 - Players start with a mundane reliquary, and swapping souls between reliquaries is free
@@ -33,7 +32,6 @@ Loot can be obtained or improved in the following ways:
 - Legendary items have their legendary levels and discovered modifiers soft-capped, requiring a more expensive shrine to upgrade them beyond that level 
 
 ## Rings
-[//]: # (- TODO decide on actual ring points limit alongside creation of ring content)
 [//]: # (- goal: reduce complexity for players [static limit value, unlimited rings])
 - Players have an unlimited number of ring slots, but cannot wear rings with points totalling above their limit
 - The ring points limit is 50
