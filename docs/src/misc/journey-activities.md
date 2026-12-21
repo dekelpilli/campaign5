@@ -8,6 +8,8 @@ such as food and water for adventurers and mounts, camping supplies, traps, and 
 Each day, the party works together to make a group journey activity check. The party must choose two of its members,
 potentially including sidekicks, to make a journey activity check (see the [Journey Activity Options](#journey-activity-options) section below 
 for a list of activity options). The same journey activity can only be done by one character on a given day.
+Assuming no critical successes or failures, add the two results to calculate the outcome of the day's travel
+(see the [Results](#results) section below).
 
 ## Journey Activity Options
 | Activity | Related Skill |

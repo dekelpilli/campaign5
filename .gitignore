@@ -14,11 +14,9 @@ resources/config.edn
 reporting.edn
 *.jar
 libs/
+docs/book
+.openidea/
+*.psd
 
 # should be checked in once campaign starts
 history.edn
-
-# mdbook output
-
-docs/book
-.openidea/
