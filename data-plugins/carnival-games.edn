@@ -11,14 +11,14 @@
                                  {:line "Players each write down a secret guess and reveal together. Any correct are rewarded."}
                                  {:line "If none get it right, in turn order each round, a player can ask a yes or no question, then all guess together again."}]}
                         {:name  "Geoguessr, vs host"
-                         :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party/lobby) (Map: world, Game Mode: live challenge, Movement: No Move, 1 round) and invites party."}
+                         :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party) (Map: world, Game Mode: live challenge, Movement: No Move, 1 round) and invites party."}
                                  {:line "Players may discuss and collaborate before giving their answers."}
                                  {:line "If any player is closer than the host, +1 reward."}
                                  {:line "If any player is in the right country, +1 reward."}
                                  {:line "If any player got >4000 points, +1 reward."}
                                  {:line "Rewards are allocated randomly (d20 roll off)."}]}
                         {:name  "Geoguessr, vs each other"
-                         :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party/lobby) (Map: world, Game Mode: live challenge, Movement: No Move, 1 round) and invites party."}
+                         :rules [{:line "Host sets up a [Geoguessr lobby](https://www.geoguessr.com/party) (Map: world, Game Mode: live challenge, Movement: No Move, 1 round) and invites party."}
                                  {:line "Players may not discuss or share answers/opinions."}
                                  {:line "Each player that is in the right country or got >4000 points gets +1 reward."}
                                  {:line "The player with the most points gets +1 reward."}]}
@@ -46,11 +46,11 @@
                                  {:line "Each player that gets it right gets one reward."}
                                  {:line "If no one gets it right, second round of guessing until someone does."}]}
                         {:name  "Langoguessr"
-                         :rules [{:line "Host plays a sentence from a [random language](https://languageguessr.io/)."}
+                         :rules [{:line "Host plays a sentence from a [random language](https://languageguessr.io/daily)."}
                                  {:line "Each player sends their guess in secret."}
-                                 {:line "Each player whose guess scored at least 80% gets +1 reward."}
+                                 {:line "Each player whose guess scored at least 75% genetic, or 60%+ overall, gets +1 reward."}
                                  {:line "Each player that guessed the correct language gets +1 reward."}
-                                 {:line "If no rewards have been given out, the player that guessed closest gets 1 reward."}]}
+                                 {:line "If no rewards have been given out, the player that guessed closest (overall) gets 1 reward."}]}
                         {:name  "Ito"
                          :rules [{:line "Host sets up a game of Ito, where each player gets one number card."}
                                  {:line "Host draws a topic card, and the party may choose which side of the card to use."}

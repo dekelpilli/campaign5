@@ -64,13 +64,15 @@
                :id        :carnival-games
                :label     "Carnival games"
                :section   "Travel"
-               :generator {:hidden? true}
+               :generator {:hidden? true
+                           :history :button}
                :data      {:source "data-plugins/carnival-games.edn"}}
               {:type      :data
                :id        :weather
                :label     "Weather"
                :section   "Travel"
-               :generator {:hidden? true}
+               :generator {:hidden? true
+                           :history :button}
                :data      {:source "data-plugins/weather.edn"}}
               {:type    :page
                :id      :travel
@@ -83,12 +85,13 @@
                :section "Utilities"
                :jar     {:path       "target/campaign5.jar"
                          :entrypoint campaign5.soul-procs/-soul-proc-generator}}
-              {:type    :jar
-               :id      :languages
-               :label   "Language distances"
-               :section "Travel"
-               :jar     {:path       "target/campaign5.jar"
-                         :entrypoint campaign5.languages/-language-distance-generator}}]
+              {:type      :jar
+               :id        :languages
+               :label     "Language distances"
+               :section   "Travel"
+               :generator {:history :button}
+               :jar       {:path       "target/campaign5.jar"
+                           :entrypoint campaign5.languages/-language-distance-generator}}]
  :reporting  #include "reporting.edn"
  :loot-table [{:id     :rings ;SPEC: Intentional (reference new page tool with reliquary + ring)
                :ranges [[1 18] [100 100]]}
