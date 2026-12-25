@@ -1,5 +1,29 @@
-;TODO make a legendary similar Manna, but replenishing exertion points(?)
-[{:name         "Extended Demise"
+[{:name         "Iwatōshi"
+  :inherent     [{:template   "When you use an a maneuver you have not yet used since your last short rest, reduce its cost by {{#lt level 3}}1 exertion point{{else}}2 exertion points{{/lt}}."
+                  :signature? true
+                  :affinities #{:resource}}
+                 {:template   "You are proficient with all weapons you wield."
+                  :affinities #{:offence}}
+                 {:template   "{{#gt level 2}}+1 AB with weapon attacks against enemies with at least 4 armour.{{/gt}}"
+                  :affinities #{:offence}}
+                 {:template "While bloodied, you become {{sns-condition \"taunted\"}} and {{sns-condition \"fixated\"}} by an attacker that hits you. This replaces any other taunts and fixations already on you."}]
+  :discoverable [{:template   "+{{damage}} damage with weapon attacks for each different maneuver you have used during the current combat."
+                  :vars       {:damage {:value  1
+                                        :points 3}}
+                  :affinities #{:offence}}
+                 {:template   "You may reposition yourself in the initiative tracker when you use your last exertion point (although you cannot act twice in the same round)."
+                  :affinities #{:tactics}}
+                 {:template   "Gain +{{exertion}} exertion when you finish a long rest (including potentially above your usual maximum)."
+                  :vars       {:exertion {:value  1
+                                          :points 2}}
+                  :affinities #{:affinities #{:resource}}}
+                 {:template   "+{{known}} maximum maneuvers known."
+                  :vars       {:known {:value  1
+                                       :points 2}}
+                  :affinities #{:tactics}}
+                 {:template   "Whenever you use a reaction to make an interception, you may use the same reaction to make an opportunity attack against the attacker (if your weapon/range restrictions allow)."
+                  :affinities #{:offence :tactics}}]}
+ {:name         "Extended Demise"
   :inherent     [{:template   "Ongoing harms you inflict {{#gt level 1}}have a 50% chance to{{/gt}} deal harm for one round after they end (including being ended with a save, or moving out of their area)."
                   :signature? true
                   :affinities #{:offence}}
@@ -27,13 +51,12 @@
                  {:template   "Enemies taking ongoing harm from your effects are {{sns-condition \"sluggish\"}}."
                   :affinities #{:control}}]}
  {:name         "Maleficarum"
-  :inherent     [{:template   "If you cast a Concentration Curse while you are already concentrating on a Curse, the spell shares concentration with your existing concentration. You can concentrate on {{#lt level 3}}2{{else}}3{{/lt}} such Curses at a time."
+  :inherent     [{:template   "If you cast a Concentration Jinx while you are already concentrating on a Jinx, the spell shares concentration with your existing concentration. You can concentrate on {{#lt level 3}}2{{else}}3{{/lt}} such Jinxes at a time."
                   :signature? true
-                  ;TODO instead of this definition, make a list? currently bane is not included
-                  :metadata   ["A Curse is a non-damaging necrotic spell that causes a condition, mark, or other negative effect on a target."]
+                  :metadata   ["A Jinx is a non-damaging necrotic spell that causes a condition, mark, or other negative effect on a target."]
                   :affinities #{:support :control}}
-                 {:template   "You may learn any Curse, regardless if it is available on your class' spell list."
-                  :metadata   ["A Curse is a non-damaging necrotic spell that causes a condition, mark, or other negative effect on a target."]
+                 {:template   "You may learn any Jinx, regardless if it is available on your class' spell list."
+                  :metadata   ["A Jinx is a non-damaging necrotic spell that causes a condition, mark, or other negative effect on a target."]
                   :affinities #{:tactics :support :control}}
                  {:template "After you cast a non-necromancy spell, you have a 1/8 chance to lose an additional equivalent spell slot, if available."}
                  {:template   "{{#gt level 1}}+1 AB with necromancy spells while you are concentrating on multiple spells.{{/gt}}"
