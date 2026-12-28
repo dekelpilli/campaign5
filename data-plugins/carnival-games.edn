@@ -41,10 +41,6 @@
                          :rules [{:line "Each player takes turns to give Taboo clues to the host."}
                                  {:line "Each player that has 4+ successful words in the time limit gets +1 reward."}
                                  {:line "The player with the most successful words gets +1 reward."}]}
-                        {:name  "Sniffoguessr"
-                         :rules [{:line "Host gets a random spice from the pantry, giving a little to each player."}
-                                 {:line "Each player that gets it right gets one reward."}
-                                 {:line "If no one gets it right, second round of guessing until someone does."}]}
                         {:name  "Langoguessr"
                          :rules [{:line "Host plays a sentence from a [random language](https://languageguessr.io/daily)."}
                                  {:line "Each player sends their guess in secret."}

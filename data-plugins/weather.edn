@@ -1,13 +1,23 @@
-{:tables     {:weather [{:name   "Downpour"
-                         :effect "You cannot use Strength checks for journey activities today."}
-                        {:name   "Blizzard"
-                         :effect "You cannot use Dexterity checks for journey activities today."}
-                        {:name   "Heavy Winds"
-                         :effect "You cannot use Intelligence checks for journey activities today."}
-                        {:name   "Sweltering"
-                         :effect "You cannot use Wisdom checks for journey activities today."}
-                        {:name   "Acid Rain"
-                         :effect "You cannot use Charisma checks for journey activities today."}]}
+{:tables     {:weather [{:name           "Downpour"
+                         :ability-scores ["Strength" "Dexterity"]}
+                        {:name           "Heavy Winds"
+                         :ability-scores ["Strength" "Intelligence"]}
+                        {:name           "Blizzard"
+                         :ability-scores ["Strength" "Wisdom"]}
+                        {:name           "Sweltering"
+                         :ability-scores ["Strength" "Charisma"]}
+                        {:name           "Acid Rain"
+                         :ability-scores ["Dexterity" "Intelligence"]}
+                        {:name           "Dense Fog"
+                         :ability-scores ["Dexterity" "Wisdom"]}
+                        {:name           "Dust Storm"
+                         :ability-scores ["Dexterity" "Charisma"]}
+                        {:name           "Thunderstorm"
+                         :ability-scores ["Intelligence" "Wisdom"]}
+                        {:name           "Aurora"
+                         :ability-scores ["Intelligence" "Charisma"]}
+                        {:name           "Hailstorm"
+                         :ability-scores ["Wisdom" "Charisma"]}]}
  :let        {:weather {:choose :weather}}
  :view-model {:loot/title    "Weather ({{weather.name}})"
-              :loot/sections [{:section/items [{:item/body {:data/field [:weather :effect]}}]}]}}
+              :loot/sections [{:section/items [{:item/body "You can only use {{weather.ability-scores.[0]}} or {{weather.ability-scores.[1]}} checks for journey activities today."}]}]}}
