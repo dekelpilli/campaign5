@@ -91,8 +91,7 @@
                         {:reward "Gain a travel charm. After rolling for a journey activity, you may consume any number of travel charms to lower your journey activity's critical requirement by 1 point per charm used"}]}
  :let        {:game   {:choose :games}
               :reward {:choose :rewards}}
- :view-model {:loot/title    "{{game.name}}"
-              :loot/subtitle "Carnival Game"
+ :view-model {:loot/title    "Carnival Game: {{game.name}}"
               :loot/sections [{:section/heading "Rules"
                                :section/items   {:data/each [:game :rules]
                                                  :data/as   {:item/body {:data/field :line}}}}

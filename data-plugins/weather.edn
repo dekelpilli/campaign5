@@ -1,23 +1,34 @@
-{:tables     {:weather [{:name           "Downpour"
-                         :ability-scores ["Strength" "Dexterity"]}
-                        {:name           "Heavy Winds"
-                         :ability-scores ["Strength" "Intelligence"]}
+{:tables     {:weather [{:name           "Thunderstorm"
+                         :ability-scores ["Strength" "Dexterity"]
+                         :description    "Constant thunder drowns out speech and thought, leaving only your body to rely on."}
                         {:name           "Blizzard"
-                         :ability-scores ["Strength" "Wisdom"]}
-                        {:name           "Sweltering"
-                         :ability-scores ["Strength" "Charisma"]}
+                         :ability-scores ["Strength" "Intelligence"]
+                         :description    "Numbing snow hides every landmark, so push through the drifts and navigate by reckoning."}
+                        {:name           "Heavy Winds"
+                         :ability-scores ["Strength" "Wisdom"]
+                         :description    "Voices are lost and nimble steps are blown astray, so brace yourself and read the gusts."}
+                        {:name           "Cold Snap"
+                         :ability-scores ["Strength" "Charisma"]
+                         :description    "Fingers and minds go numb in the bitter cold, so endure it and keep spirits high."}
                         {:name           "Acid Rain"
-                         :ability-scores ["Dexterity" "Intelligence"]}
-                        {:name           "Dense Fog"
-                         :ability-scores ["Dexterity" "Wisdom"]}
-                        {:name           "Dust Storm"
-                         :ability-scores ["Dexterity" "Charisma"]}
-                        {:name           "Thunderstorm"
-                         :ability-scores ["Intelligence" "Wisdom"]}
-                        {:name           "Aurora"
-                         :ability-scores ["Intelligence" "Charisma"]}
+                         :ability-scores ["Dexterity" "Intelligence"]
+                         :description    "Toughing it out only gets you burned, so plan a safe route and dart between cover."}
                         {:name           "Hailstorm"
-                         :ability-scores ["Wisdom" "Charisma"]}]}
+                         :ability-scores ["Dexterity" "Wisdom"]
+                         :description    "Keep a watchful eye on the sky, and be ready to dodge what falls from it."}
+                        {:name           "Freezing Rain"
+                         :ability-scores ["Dexterity" "Charisma"]
+                         :description    "Clear ice coats everything and force only makes you slip, so tread lightly and encourage each other."}
+                        {:name           "Dense Fog"
+                         :ability-scores ["Intelligence" "Wisdom"]
+                         :description    "Rushing ahead is dangerous when you can barely see, so trust deduction and your other senses."}
+                        {:name           "Sweltering"
+                         :ability-scores ["Intelligence" "Charisma"]
+                         :description    "It is too hot for exertion and mirages fool the senses, leaving only wits and words."}
+                        {:name           "Aurora"
+                         :ability-scores ["Wisdom" "Charisma"]
+                         :description    "An eerie, mystical sky favours intuition and presence over logic and muscle."}]}
  :let        {:weather {:choose :weather}}
- :view-model {:loot/title    "Weather ({{weather.name}})"
+ :view-model {:loot/title    "Weather: {{weather.name}}"
+              :loot/subtitle "{{weather.description}}"
               :loot/sections [{:section/items [{:item/body "You can only use {{weather.ability-scores.[0]}} or {{weather.ability-scores.[1]}} checks for journey activities today."}]}]}}

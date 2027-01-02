@@ -25,7 +25,7 @@
                                                  :loot/sections [{:section/items [{:item/body "Draw 1 tarot card"}]}]}}}}
               {:type      :jar
                :id        :tarot
-               :label     "Tarot cards"
+               :label     "Tarot Cards"
                :generator {:history :button}
                :jar       {:path       "target/campaign5.jar"
                            :entrypoint campaign5.tarot/-tarot-generator}}

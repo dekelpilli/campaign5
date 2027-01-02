@@ -121,7 +121,7 @@
       (->> (r/sample rng runes)
            (add-rune-mod rng)
            (rune->view-model id))
-      {:loot/title  "No rune inspirations found for character '{{}}'"
+      {:loot/title  "No rune inspirations found for character '{{character}}'"
        :loot/error? true
        :loot/vars   {:character {:value    (:character inputs)
                                  :context? true}}}))
